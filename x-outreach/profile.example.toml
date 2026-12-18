@@ -1,0 +1,36 @@
+# Copy of this file is your profile.toml (`python -m xoutreach init`).
+# It is the ONLY source of claims a DM may make. The validator rejects any
+# number, URL or claim that is not traceable to a fact below or to the post.
+# `run` refuses to draft while any fact still starts with TODO.
+
+[criteria]
+# Keywords that make a post relevant (case-insensitive substrings).
+want = ["founding engineer", "product engineer", "applied ai", "full stack", "typescript"]
+# Keywords that count against a post.
+avoid = ["unpaid", "equity only", "on-site only"]
+# Plain-language notes the scoring model reads (stage, remote, visa, pay floor...).
+notes = "TODO: e.g. remote-friendly, seed to Series A, no degree requirement"
+# Only posts scoring at or above this get a draft (1-10).
+min_score = 8
+
+[limits]
+daily_draft_cap = 15       # drafts queued per UTC day
+author_cooldown_days = 30  # no second DM to the same founder inside this window
+max_post_age_days = 7      # older posts are dropped at ingest
+
+# kinds: proof (a claim about your work), link (a URL you may share),
+#        ask (the low-friction closing line), context (background, never quoted)
+[[facts]]
+id = "p1"
+kind = "proof"
+text = "TODO: one verifiable thing you shipped, with the real number if there is one."
+
+[[facts]]
+id = "l1"
+kind = "link"
+text = "TODO: https://your-repo-or-demo.example"
+
+[[facts]]
+id = "a1"
+kind = "ask"
+text = "TODO: e.g. Happy to send a 60-second Loom or the repo if you're still looking."
