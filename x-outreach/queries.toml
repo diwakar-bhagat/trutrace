@@ -1,0 +1,14 @@
+# Search operator pack. `python -m xoutreach queries` turns each into an X search
+# URL (live tab) for you to open yourself. Edit freely.
+
+[[query]]
+name = "founding-roles-with-traction"
+q = '("hiring" OR "looking for") ("founding engineer" OR "product engineer" OR "applied ai" OR "full stack") -filter:replies min_faves:5'
+
+[[query]]
+name = "remote-stack-match"
+q = '("hiring" OR "join us") ("remote" OR "async") ("typescript" OR "next.js" OR "ai") -filter:replies'
+
+[[query]]
+name = "funded-and-dm-open"
+q = '("seed" OR "series a" OR "yc") "hiring" "dm" -filter:replies'
